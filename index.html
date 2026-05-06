@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily_news</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<script>
+    var num = 1;
+    function changenew(){
+        let link = "https://picsum.photos/800/200?random="
+        document.getElementById("banner").src = link+num;
+        document.getElementById("numero").innerHTML = num;
+        num = num + 1;
+    }
+</script>
+
+<body>
+    <header>
+        <div class="trademark">
+            <img src="images/capibara.png" alt="logo capibara">
+            <h1>El Capibara Bipolar</h1>
+        </div>
+        <nav id="navigation">
+            <button class="dropdown" style="float: right;"><img src="images/menu-burger.svg" alt="menu"></button>
+            <ul>
+                <li><a href="#nacionales" class="anav"><img src="images/building.svg" alt="nacional">Nacionales</a></li>
+                <li><a href="#internacionales" class="anav"><img src="images/world.svg" alt="internacional">Internacionales</a></li>
+                <li><a href="#economia" class="anav"><img src="images/briefcase.svg" alt="economia">Economía</a></li>
+                <li><a href="#deportes" class="anav"><img src="images/football-player.svg" alt="deporte">Deportes</a></li>
+                <li><a href="#horoscopo" class="anav"><img src="images/galaxy-planet.svg" alt="horoscopo">Horoscopo</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="topnews">
+            <button class="slide" onclick="changenew()"><img src="images/angle-left.svg" alt="left"></button>
+            <img src="https://picsum.photos/800/200" alt="noticia" id="banner">
+            <h3>Titular de noticia <span id="numero"></span></h3>
+            <button class="slide" onclick="changenew()"><img src="images/angle-right.svg" alt="right"></button>
+        </section>
+
+        <section id="nacionales">
+            <h3>Nacionales</h3>
+            <div class="bloque">
+                <article class="marticle">
+                    <h4 class="stitle">Titulo de noticia principal de seccion</h4>
+                    <img src="https://picsum.photos/400/300?random=1" alt="gasolinera-detalle">
+                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Laboriosam deserunt ad tenetur libero maxime fugiat a! Maxime, minus! Fugit sapiente odit quis ratione ducimus inventore iste fugiat placeat quibusdam neque consequuntur saepe perspiciatis.</p>
+                </article>
+                <aside>
+                    <div class="subloque">
+                        <article class="subarticle">
+                            <img src="https://picsum.photos/400/300?random=2" alt="gasolinera-detalle">
+                            <p>Titulo de noticia secundaria de la seccion.</p>
+                        </article>
+                        <article class="subarticle">
+                            <img src="https://picsum.photos/400/300?random=3" alt="gasolinera-detalle">
+                            <p>Titulo de noticia tercera de la seccion.</p>
+                        </article>
+                    </div>
+                    <h4>Titulo de noticia cuarta de la seccion.</h4>
+                    <h4>Titulo de noticia quinta de la seccion.</h4>
+                    <h4>Titulo de noticia sexta de la seccion.</h4>
+                    <h4>Titulo de noticia septima de la seccion.</h4>
+                </aside>
+            </div>
+            <button class="return"><a href="#topnews">Volver a inicio</a></button>
+        </section>
+
+        <section id="internacionales">
+            <h3>Interacionales</h3>
+            <div class="bloque">
+                <article class="marticle">
+                    <h4 class="stitle">Titulo de noticia principal de seccion</h4>
+                    <img src="https://picsum.photos/400/300?random=4" alt="gasolinera-detalle">
+                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Laboriosam deserunt ad tenetur libero maxime fugiat a! Maxime, minus! Fugit sapiente odit quis ratione ducimus inventore iste fugiat placeat quibusdam neque consequuntur saepe perspiciatis.</p>
+                </article>
+                <aside>
+                    <div class="subloque">
+                        <article class="subarticle">
+                            <img src="https://picsum.photos/400/300?random=5" alt="gasolinera-detalle">
+                            <p>Titulo de noticia secundaria de la seccion.</p>
+                        </article>
+                        <article class="subarticle">
+                            <img src="https://picsum.photos/400/300?random=6" alt="gasolinera-detalle">
+                            <p>Titulo de noticia tercera de la seccion.</p>
+                        </article>
+                    </div>
+                    <h4>Titulo de noticia cuarta de la seccion.</h4>
+                    <h4>Titulo de noticia quinta de la seccion.</h4>
+                    <h4>Titulo de noticia sexta de la seccion.</h4>
+                    <h4>Titulo de noticia septima de la seccion.</h4>
+                </aside>
+            </div>
+            <button class="return"><a href="#topnews">Volver a inicio</a></button>
+        </section>
+
+        <section id="economia">
+            <h3>Economía</h3>
+            <div class="bloque">
+                <article class="marticle">
+                    <h4 class="stitle">Titulo de noticia principal de seccion</h4>
+                    <img src="https://picsum.photos/400/300?random=7" alt="gasolinera-detalle">
+                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Laboriosam deserunt ad tenetur libero maxime fugiat a! Maxime, minus! Fugit sapiente odit quis ratione ducimus inventore iste fugiat placeat quibusdam neque consequuntur saepe perspiciatis.</p>
+                </article>
+                <aside>
+                    <div class="subloque">
+                        <article class="subarticle">
+                            <img src="https://picsum.photos/400/300?random=8" alt="gasolinera-detalle">
+                            <p>Titulo de noticia secundaria de la seccion.</p>
+                        </article>
+                        <article class="subarticle">
+                            <img src="https://picsum.photos/400/300?random=9" alt="gasolinera-detalle">
+                            <p>Titulo de noticia tercera de la seccion.</p>
+                        </article>
+                    </div>
+                    <h4>Titulo de noticia cuarta de la seccion.</h4>
+                    <h4>Titulo de noticia quinta de la seccion.</h4>
+                    <h4>Titulo de noticia sexta de la seccion.</h4>
+                    <h4>Titulo de noticia septima de la seccion.</h4>
+                </aside>
+            </div>
+            <button class="return"><a href="#topnews">Volver a inicio</a></button>
+        </section>
+
+        <section id="deporte">
+            <h3>Deportes</h3>
+            <div class="bloque">
+                <article class="marticle">
+                    <h4 class="stitle">Titulo de noticia principal de seccion</h4>
+                    <img src="https://picsum.photos/400/300?random=10" alt="gasolinera-detalle">
+                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Laboriosam deserunt ad tenetur libero maxime fugiat a! Maxime, minus! Fugit sapiente odit quis ratione ducimus inventore iste fugiat placeat quibusdam neque consequuntur saepe perspiciatis.</p>
+                </article>
+                <aside>
+                    <div class="subloque">
+                        <article class="subarticle">
+                            <img src="https://picsum.photos/400/300?random=11" alt="gasolinera-detalle">
+                            <p>Titulo de noticia secundaria de la seccion.</p>
+                        </article>
+                        <article class="subarticle">
+                            <img src="https://picsum.photos/400/300?random=12" alt="gasolinera-detalle">
+                            <p>Titulo de noticia tercera de la seccion.</p>
+                        </article>
+                    </div>
+                    <h4>Titulo de noticia cuarta de la seccion.</h4>
+                    <h4>Titulo de noticia quinta de la seccion.</h4>
+                    <h4>Titulo de noticia sexta de la seccion.</h4>
+                    <h4>Titulo de noticia septima de la seccion.</h4>
+                </aside>
+            </div>
+            <button class="return"><a href="#topnews">Volver a inicio</a></button>
+        </section>
+
+        <section id="horoscopo">
+            <h3>Horoscopo</h3>
+            <div class="bloque">
+                <article class="marticle">
+                    <h4 class="stitle">Titulo de noticia principal de seccion</h4>
+                    <img src="https://picsum.photos/400/300?random=13" alt="gasolinera-detalle">
+                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Laboriosam deserunt ad tenetur libero maxime fugiat a! Maxime, minus! Fugit sapiente odit quis ratione ducimus inventore iste fugiat placeat quibusdam neque consequuntur saepe perspiciatis.</p>
+                </article>
+                <aside>
+                    <div class="subloque">
+                        <article class="subarticle">
+                            <img src="https://picsum.photos/400/300?random=14" alt="gasolinera-detalle">
+                            <p>Titulo de noticia secundaria de la seccion.</p>
+                        </article>
+                        <article class="subarticle">
+                            <img src="https://picsum.photos/400/300?random=15" alt="gasolinera-detalle">
+                            <p>Titulo de noticia tercera de la seccion.</p>
+                        </article>
+                    </div>
+                    <h4>Titulo de noticia cuarta de la seccion.</h4>
+                    <h4>Titulo de noticia quinta de la seccion.</h4>
+                    <h4>Titulo de noticia sexta de la seccion.</h4>
+                    <h4>Titulo de noticia septima de la seccion.</h4>
+                </aside>
+            </div>
+            <button class="return"><a href="#topnews">Volver a inicio</a></button>
+        </section>
+
+    </main>
+    <footer><p>2026 HTML + CSS + Semantic // Barcelona // Jose</p></footer>
+</body>
+</html>

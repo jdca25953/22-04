@@ -1,0 +1,256 @@
+:root{
+    scroll-behavior: smooth;
+}
+
+body{
+    width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    background-image: url(images/waves.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    opacity: 80%;
+}
+
+header{
+    box-sizing: inherit;
+    width: 100%;
+    max-height: 80px;
+    padding-left: 1%;
+    display: flex;
+    position: fixed;
+    top: 0;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f5b027;
+}
+
+.trademark{
+    width: 90%;
+    display: flex;
+    align-items: center;
+    gap: 2%;
+    text-align: center;
+}
+
+.trademark img{
+    width: 50px;
+}
+
+nav{
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown{
+    border: 0;
+    cursor: pointer;
+    background-color: #f5b027;
+}
+
+nav:hover{
+    ul{display: block;}
+    .dropdown{background-color: #c58f22;}
+}
+
+nav ul{
+    list-style: none;
+    display: none;
+    position: absolute;
+    right: 0;
+    background-color: #f5b027;
+    min-width: 200px;
+    z-index: 1;
+}
+
+nav li{
+    padding: 12px 10px;
+    display: block;
+}
+
+nav li:hover{
+    transform: scale(1.2);
+    font-weight: bold;
+}
+
+nav img{
+    width: 30px;
+}
+
+.anav{
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: rgb(17, 17, 17);
+}
+
+main{
+    box-sizing: inherit;
+    margin-top: 80px;
+    width: 90%;
+}
+
+#topnews{
+    box-sizing: inherit;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgb(17, 17, 17, 0.5);
+    color: antiquewhite;
+    padding-inline: 5%;
+    padding-block: 1%;
+    gap: 2%;
+    text-align: center;
+}
+
+#topnews h3{
+    font-size: 4vw;
+    margin: 0;
+}
+
+#banner{
+    width: 60%;
+    min-height: 80px;
+    border-radius: 8px;
+}
+
+.slide{
+    width: 5%;
+    height: 50px;
+    border-radius: 25px;
+    border-width: 0px;
+    background-color: rgb(245, 176, 39, 0.5);
+}
+
+.slide img{
+    width: 60%;
+}
+
+.slide:hover{
+    background-color: rgb(245, 176, 39, 0.85);
+}
+
+section{
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(255, 255, 255, 0.6);
+    padding-block: 2%;
+    padding-inline: 5%;
+    row-gap: 0.5em;
+}
+
+section h3{
+    font-size: 28px;
+    margin: 0;
+}
+
+.bloque{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    row-gap: 0.5em;
+}
+
+article{
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 50%;
+    text-align: justify;
+    padding: 4% 2% 4% 2%;
+    background-color: rgba(240, 248, 255, 0.616);
+    border-radius: 8px;
+    gap: 2%;
+}
+
+article p{
+    margin: 0;
+    padding-block: 2%;
+}
+
+.marticle{
+    width: 47%;
+    min-width: 272px;
+    p{font-weight: bold; margin: 0; padding-bottom: 2%;}
+}
+
+.stitle{
+    font-size: 20px; 
+    margin: 0;
+}
+
+article img{
+    width: 100%;
+    border-radius: 5px;
+}
+
+aside{
+    display: flex;
+    flex-direction: column;
+    width: 47%;
+    min-width: 283px;
+    justify-content: space-between;
+    row-gap: 0.5em;
+
+}
+
+.subloque{
+    width: 100%;
+    display: flex;
+    margin: 0;
+    gap: 2%;
+}
+
+.subarticle{
+    min-width: 120px;
+    margin: 0;
+}
+
+aside h4{
+    margin: 0;
+    padding-block: 4%;
+    padding-inline: 2%;
+    border-radius: 8px;
+    font-weight: 100;
+    background-color: rgba(240, 248, 255, 0.616);
+}
+
+.return{
+    padding: 1%;
+    margin-left: auto;
+    min-width: 120px;
+    background-color: #f5b027;
+    border: 0;
+    border-radius: 4px;
+    box-shadow: 0px 7px 15px 0px rgba(0, 0, 0, 0.5);
+}
+
+.return a{
+    text-decoration: none;
+    color: black;
+}
+
+.return:hover{
+    font-weight: bold;
+}
+
+footer{ 
+    box-sizing: inherit;
+    width: 90%;
+    display: flex;
+    align-items: center;
+    padding-inline: 10%;
+    justify-content: center;
+    background-color: #F54927;
+}
